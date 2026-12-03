@@ -1,5 +1,5 @@
 %define  version	4.2
-%define release	13
+%define release	14
 
 Summary:	A program to generate Web picture albums
 Name:		cthumb
@@ -8,7 +8,7 @@ Release:	%release
 License:	GPL
 Group:		Networking/WWW
 Source0:	http://cthumb.sourceforge.net/cthumb-%{version}.tar.bz2
-URL:		https://cthumb.sourceforge.net/
+URL:		https://web.archive.org/web/20161009151909/http://cthumb.sourceforge.net/
 BuildArch:	noarch
 Requires:	perl-base
 Requires:	perl-HTML-Parser
